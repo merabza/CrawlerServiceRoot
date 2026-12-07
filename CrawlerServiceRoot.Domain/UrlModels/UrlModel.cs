@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using CrawlerServiceRoot.Domain.ContentsAnalysis;
 using CrawlerServiceRoot.Domain.ExtensionModels;
 using CrawlerServiceRoot.Domain.HostModels;
+using CrawlerServiceRoot.Domain.PseudoFolders;
 using CrawlerServiceRoot.Domain.SchemeModels;
 using CrawlerServiceRoot.Domain.TermsByUrls;
 using CrawlerServiceRoot.Domain.UrlGraphNodes;
@@ -22,6 +23,14 @@ public sealed class UrlModel
     public bool IsSiteMap { get; set; }
 
     public bool IsAllowed { get; set; }
+
+    //ფსევდოფოლდერი, რომელშიც ეს ბმული დევს
+    public int? PseudoFolderId { get; set; }
+
+    //გვერდზე ბოლო ანალიზისას დათვლილი ქართული სიტყვების რაოდენობა (null - ჯერ არ დათვლილა)
+    public int? WordsCount { get; set; }
+
+    public PseudoFolder? PseudoFolderNavigation { get; set; }
 
     public HostModel HostNavigation
     {

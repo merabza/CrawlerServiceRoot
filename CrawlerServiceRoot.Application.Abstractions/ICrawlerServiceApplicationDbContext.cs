@@ -4,6 +4,7 @@ using CrawlerServiceRoot.Domain.ContentsAnalysis;
 using CrawlerServiceRoot.Domain.ExtensionModels;
 using CrawlerServiceRoot.Domain.HostModels;
 using CrawlerServiceRoot.Domain.HostsByBatches;
+using CrawlerServiceRoot.Domain.PseudoFolders;
 using CrawlerServiceRoot.Domain.Robots;
 using CrawlerServiceRoot.Domain.SchemeModels;
 using CrawlerServiceRoot.Domain.TaskModels;
@@ -29,6 +30,7 @@ public interface ICrawlerServiceApplicationDbContext
     DbSet<ExtensionModel> Extensions { get; }
     DbSet<HostByBatch> HostsByBatches { get; }
     DbSet<HostModel> Hosts { get; }
+    DbSet<PseudoFolder> PseudoFolders { get; }
     DbSet<Robot> Robots { get; }
     DbSet<SchemeModel> Schemes { get; }
     DbSet<TaskModel> Tasks { get; }
@@ -43,4 +45,7 @@ public interface ICrawlerServiceApplicationDbContext
     IDbContextTransaction BeginTransaction();
     EntityEntry<TEntity> Entry<TEntity>(TEntity entity) where TEntity : class;
     EntityEntry<TEntity> Update<TEntity>(TEntity entity) where TEntity : class;
+
+    //DbContext-ს ეს თვისება უკვე აქვს; ქრაულერს change tracker-ის გასასუფთავებლად სჭირდება
+    ChangeTracker ChangeTracker { get; }
 }

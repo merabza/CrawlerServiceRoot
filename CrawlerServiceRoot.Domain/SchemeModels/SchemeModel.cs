@@ -2,6 +2,7 @@
 
 using System.Collections.Generic;
 using CrawlerServiceRoot.Domain.HostsByBatches;
+using CrawlerServiceRoot.Domain.PseudoFolders;
 using CrawlerServiceRoot.Domain.Robots;
 using CrawlerServiceRoot.Domain.UrlModels;
 using SystemTools.SystemToolsShared;
@@ -17,4 +18,5 @@ public sealed class SchemeModel : ItemData
     public ICollection<UrlModel> Urls { get; set; } = new HashSet<UrlModel>();
     public ICollection<HostByBatch> HostsByBatches { get; set; } = new HashSet<HostByBatch>();
     public ICollection<Robot> Robots { get; set; } = new HashSet<Robot>();
+    public ICollection<PseudoFolder> PseudoFolders { get; set; } = new HashSet<PseudoFolder>();
 }
