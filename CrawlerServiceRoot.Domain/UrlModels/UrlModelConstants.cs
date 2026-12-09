@@ -2,5 +2,5 @@
 
 public static class UrlModelConstants
 {
-    public const int UrlNameLength = 2048;
+    public const int UrlNameLength = 4000;
 }
