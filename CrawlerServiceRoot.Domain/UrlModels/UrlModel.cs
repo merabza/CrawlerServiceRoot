@@ -30,6 +30,26 @@ public sealed class UrlModel
     //გვერდზე ბოლო ანალიზისას დათვლილი ქართული სიტყვების რაოდენობა (null - ჯერ არ დათვლილა)
     public int? WordsCount { get; set; }
 
+    //გვერდის ხარისხის მეტრიკები ბოლო ანალიზიდან (null - ჯერ არ დათვლილა).
+    //შინაარსის ბლოკი არის გვერდის ტექსტური ბლოკი (პარაგრაფი, სიის ელემენტი...), რომელიც ნავიგაციაში,
+    //სათაურში, ფუტერში ან გვერდით პანელში არ დევს, საკმარისად გრძელია, ძირითადად ქართულია,
+    //ბმულები ცოტა აქვს და წინადადების დამამთავრებელ ნიშანს შეიცავს
+
+    //ყველა ხილული სიტყვა (ქართული და უცხო, ნავიგაციისა და ბმულების ჩათვლით)
+    public int? TotalWordsCount { get; set; }
+
+    //ბმულების (a ტეგის) ტექსტში მოქცეული სიტყვები
+    public int? LinkWordsCount { get; set; }
+
+    //ქართული სიტყვები მხოლოდ შინაარსის ბლოკებში
+    public int? ContentWordsCount { get; set; }
+
+    //განსხვავებული ქართული სიტყვები შინაარსის ბლოკებში
+    public int? ContentUniqueWordsCount { get; set; }
+
+    //წინადადების დამამთავრებელი ნიშნების რაოდენობა შინაარსის ბლოკებში
+    public int? ContentSentencesCount { get; set; }
+
     public PseudoFolder? PseudoFolderNavigation { get; set; }
 
     public HostModel HostNavigation
