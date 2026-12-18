@@ -2,6 +2,7 @@ using CrawlerServiceRoot.Domain.Batches;
 using CrawlerServiceRoot.Domain.BatchParts;
 using CrawlerServiceRoot.Domain.ContentsAnalysis;
 using CrawlerServiceRoot.Domain.ExtensionModels;
+using CrawlerServiceRoot.Domain.HostContentBlocks;
 using CrawlerServiceRoot.Domain.HostModels;
 using CrawlerServiceRoot.Domain.HostsByBatches;
 using CrawlerServiceRoot.Domain.PseudoFolders;
@@ -28,6 +29,7 @@ public interface ICrawlerServiceApplicationDbContext
     DbSet<BatchPart> BatchParts { get; }
     DbSet<ContentAnalysis> ContentsAnalysis { get; }
     DbSet<ExtensionModel> Extensions { get; }
+    DbSet<HostContentBlock> HostContentBlocks { get; }
     DbSet<HostByBatch> HostsByBatches { get; }
     DbSet<HostModel> Hosts { get; }
     DbSet<PseudoFolder> PseudoFolders { get; }

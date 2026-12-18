@@ -1,6 +1,7 @@
 ﻿// ReSharper disable CollectionNeverUpdated.Global
 
 using System.Collections.Generic;
+using CrawlerServiceRoot.Domain.HostContentBlocks;
 using CrawlerServiceRoot.Domain.HostsByBatches;
 using CrawlerServiceRoot.Domain.PseudoFolders;
 using CrawlerServiceRoot.Domain.Robots;
@@ -19,4 +20,5 @@ public sealed class HostModel : ItemData
     public ICollection<HostByBatch> HostsByBatches { get; set; } = new HashSet<HostByBatch>();
     public ICollection<Robot> Robots { get; set; } = new HashSet<Robot>();
     public ICollection<PseudoFolder> PseudoFolders { get; set; } = new HashSet<PseudoFolder>();
+    public ICollection<HostContentBlock> HostContentBlocks { get; set; } = new HashSet<HostContentBlock>();
 }
